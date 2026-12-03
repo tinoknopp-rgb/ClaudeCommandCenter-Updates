@@ -1,0 +1,11 @@
+{
+  "beschreibung": "Windows-Steuerzentrale für Claude: Projekte, Chats, Live-Konnektoren, Zeit/Tokens/Kosten",
+  "tester_text": "Bitte API-Schlüssel unter ⚙ eintragen und testen: SVG-Logo erstellen lassen, einen MCP-Konnektor anlegen (Claude Desktop neu starten) und prüfen, ob er rechts grün erscheint.",
+  "links": [
+    {
+      "name": "📘 Anleitung",
+      "url": "https://github.com/tinoknopp-rgb/ClaudeCommandCenter-Updates#readme",
+      "info": "Kurzanleitung und Download"
+    }
+  ]
+}
